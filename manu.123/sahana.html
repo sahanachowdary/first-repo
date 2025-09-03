@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer-div {
+            background: linear-gradient(45deg, pink, skyblue, lavender);
+            padding: 20px;
+            overflow: hidden;
+            box-shadow: 0px 4px 6px skyblue;
+            width: 100%;
+            background-size: 100% 100%;
+            animation: motion 5s ease infinite;
+
+        }
+
+        @keyframes motion {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+
+        }
+
+        .outer-div:hover .inner-div {
+            animation-play-state: paused;
+        }
+
+        .inner-div {
+            display: flex;
+            padding: 20px 0px;
+            width: calc(100px*5);
+            animation: sliding 10s linear infinite;
+
+        }
+
+
+        @keyframes sliding {
+            0% {
+                transform: translateX(0%);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+
+        }
+
+        img {
+            width: 250px;
+            height: 150px;
+            margin-right: 20px;
+            box-shadow: 2px 2px 8px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer-div">
+        <div class="inner-div">
+            <img src="c:\Users\ANIL\Downloads\Ananya\image1.jpg" alt="image1">
+            <img src=" c:\Users\ANIL\Downloads\Ananya\image2.jpg" alt="image1">
+            <img src="c:\Users\ANIL\Downloads\Ananya\image3.jpg" alt="image3">
+            <img src="c:\Users\ANIL\Downloads\Ananya\image4.jpg" alt="image4">
+            <img src="c:\Users\ANIL\Downloads\Ananya\image5.jpg" alt="image5">
+            <img src="c:\Users\ANIL\Desktop\nature.html\download (1).jfif" alt="image6">
+            <img src="c:\Users\ANIL\Desktop\nature.html\download (2).jfif" alt="image7">
+            <img src="c:\Users\ANIL\Downloads\Ananya\image6.jpg" alt="image8">
+
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div-container {
+            background: linear-gradient(45deg, red, skyblue, yellow, green);
+            padding: 30px;
+            margin: 20px;
+            border-radius: 10px;
+            background-size: 400% 200%;
+            animation: motion 5s ease infinite, morph 5s ease infinite;
+        }
+
+        @keyframes motion {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+
+        }
+
+        @keyframes morph {
+            0% {
+                border-radius: 0% 50%;
+            }
+
+            50% {
+                border-radius: 100% 50%;
+            }
+
+            100% {
+                border-radius: 0% 50%
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="div-container">
+        <p class="para-1">para 1</p>
+        <p class="para-2">para 2</p>
+        <p class="para-3">para 3</p>
+    </div>
+    <marquee>
+        <img src="" alt="">
+        <img src="" alt="">
+        <img src="" alt="">
+        ,img
+    </marquee>
+
+
+</body>
+
+</html>
